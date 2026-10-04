@@ -1,5 +1,3 @@
-### Features :
-
 Smart Files Organizer provides several features designed to make file management faster and safer.
 
 ## Automatic File Organization
