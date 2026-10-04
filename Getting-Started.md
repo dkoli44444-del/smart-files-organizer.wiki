@@ -1,5 +1,4 @@
-### Getting Started : 
-# Getting Started
+### Getting Started :
 
 This guide explains how to install, run, and use Smart Files Organizer.
 
