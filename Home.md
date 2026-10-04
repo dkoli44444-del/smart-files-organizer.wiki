@@ -1,6 +1,5 @@
 Welcome to the smart-files-organizer wiki!
 
-### Home :
 # Smart Files Organizer
 
 Smart Files Organizer is a desktop application designed to automatically organize files into structured folders based on their file types.
